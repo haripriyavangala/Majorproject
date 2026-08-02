@@ -1,0 +1,82 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="row justify-content-center mt-4 mb-5">
+
+    <div class="col-lg-8 col-md-10">
+
+        <div class="card shadow-sm p-4">
+
+            <h2 class="mb-4 text-center">Create a New Listing</h2>
+
+            <form method="POST" action="/listings">
+
+                <div class="mb-3">
+                    <label class="form-label">Title</label>
+                    <input
+                        name="listing[title]"
+                        type="text"
+                        class="form-control"
+                        placeholder="Enter title"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Description</label>
+                    <textarea
+                        name="listing[description]"
+                        class="form-control"
+                        rows="3"
+                        placeholder="Enter description"></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Image URL</label>
+                    <input
+                        name="listing[image][url]"
+                        type="text"
+                        class="form-control"
+                        placeholder="Enter image URL">
+                </div>
+
+                <div class="row">
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Price</label>
+                        <input
+                            name="listing[price]"
+                            type="number"
+                            class="form-control"
+                            placeholder="1500">
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Location</label>
+                        <input
+                            name="listing[location]"
+                            type="text"
+                            class="form-control"
+                            placeholder="Jaipur">
+                    </div>
+
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Country</label>
+                    <input
+                        name="listing[country]"
+                        type="text"
+                        class="form-control"
+                        placeholder="India">
+                </div>
+
+                <button class="btn btn-danger add-btn">
+                    Add Listing
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
